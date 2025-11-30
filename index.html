@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop: Nach dem Studium</title>
+    <style>
+        /* Grundlegende Einstellungen */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+
+        /* Header Bereich */
+        header {
+            background-color: #ffffff;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            margin: 0;
+            color: #2c3e50;
+            font-size: 2.5rem;
+        }
+
+        p {
+            color: #666;
+            margin-top: 10px;
+        }
+
+        /* Das Grid System für die Videos */
+        .video-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+
+            /* Responsive Grid */
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            padding-bottom: 50px;
+        }
+
+        /* Die einzelne Video-Karte */
+        .video-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            position: relative;
+            display: block;
+        }
+
+        /* Hover Effekt */
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Das Thumbnail Bild */
+        .video-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+
+        /* Play-Button Overlay */
+        .play-icon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0.8;
+            transition: opacity 0.3s;
+        }
+
+        .play-icon::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 0;
+            border-top: 10px solid transparent;
+            border-bottom: 10px solid transparent;
+            border-left: 16px solid white;
+            margin-left: 4px;
+        }
+
+        .video-card:hover .play-icon {
+            opacity: 1;
+            background: rgba(255, 0, 0, 0.8);
+        }
+
+        /* Titel unter dem Bild */
+        .video-info {
+            padding: 15px;
+        }
+
+        .video-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #333;
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Workshop: Nach dem Studium</h1>
+    </header>
+
+    <main class="video-container">
+
+        <!-- Video 1: ID 4i0pP60q3a8 -->
+        <a href="https://www.youtube.com/watch?v=4i0pP60q3a8" target="_blank" class="video-card">
+            <div style="position: relative;">
+                <img src="https://img.youtube.com/vi/4i0pP60q3a8/maxresdefault.jpg" alt="Video Thumbnail">
+                <div class="play-icon"></div>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title"></h3>
+            </div>
+        </a>
+
+        <!-- Video 2: ID EvWoDK9IMI4 -->
+        <a href="https://www.youtube.com/watch?v=EvWoDK9IMI4" target="_blank" class="video-card">
+            <div style="position: relative;">
+                <img src="https://img.youtube.com/vi/EvWoDK9IMI4/maxresdefault.jpg" alt="Video Thumbnail">
+                <div class="play-icon"></div>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title"></h3>
+            </div>
+        </a>
+
+        <!-- Video 3: ID rd-SCRlTUhU -->
+        <a href="https://www.youtube.com/watch?v=rd-SCRlTUhU" target="_blank" class="video-card">
+            <div style="position: relative;">
+                <img src="https://img.youtube.com/vi/rd-SCRlTUhU/maxresdefault.jpg" alt="Video Thumbnail">
+                <div class="play-icon"></div>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title"></h3>
+            </div>
+        </a>
+
+        <!-- Video 4: ID 5f1r13R3yr0 -->
+        <a href="https://www.youtube.com/watch?v=5f1r13R3yr0" target="_blank" class="video-card">
+            <div style="position: relative;">
+                <img src="https://img.youtube.com/vi/5f1r13R3yr0/maxresdefault.jpg" alt="Video Thumbnail">
+                <div class="play-icon"></div>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title"></h3>
+            </div>
+        </a>
+
+        <!-- Video 5: ID RDsIT9rWrM8 -->
+        <a href="https://www.youtube.com/watch?v=RDsIT9rWrM8" target="_blank" class="video-card">
+            <div style="position: relative;">
+                <img src="https://img.youtube.com/vi/RDsIT9rWrM8/maxresdefault.jpg" alt="Video Thumbnail">
+                <div class="play-icon"></div>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title"></h3>
+            </div>
+        </a>
+
+        <!-- Video 6: ID metUBnU7j2k -->
+        <a href="https://www.youtube.com/watch?v=metUBnU7j2k" target="_blank" class="video-card">
+            <div style="position: relative;">
+                <img src="https://img.youtube.com/vi/metUBnU7j2k/maxresdefault.jpg" alt="Video Thumbnail">
+                <div class="play-icon"></div>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title"></h3>
+            </div>
+        </a>
+
+        <!-- Video 7: ID jgMDKMsuUEY -->
+        <a href="https://www.youtube.com/watch?v=jgMDKMsuUEY" target="_blank" class="video-card">
+            <div style="position: relative;">
+                <img src="https://img.youtube.com/vi/jgMDKMsuUEY/maxresdefault.jpg" alt="Video Thumbnail">
+                <div class="play-icon"></div>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title"></h3>
+            </div>
+        </a>
+
+        <!-- Video 8: ID kdrCuSXVfoU -->
+        <a href="https://www.youtube.com/watch?v=kdrCuSXVfoU" target="_blank" class="video-card">
+            <div style="position: relative;">
+                <img src="https://img.youtube.com/vi/kdrCuSXVfoU/maxresdefault.jpg" alt="Video Thumbnail">
+                <div class="play-icon"></div>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title"></h3>
+            </div>
+        </a>
+        <!-- Video 9: ID 7Fnct6PS5vA -->
+        <a href="https://www.youtube.com/watch?v=7Fnct6PS5vA" target="_blank" class="video-card">
+            <div style="position: relative;">
+                <img src="https://img.youtube.com/vi/7Fnct6PS5vA/maxresdefault.jpg" alt="Video Thumbnail">
+                <div class="play-icon"></div>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title"></h3>
+            </div>
+        </a>
+
+        <!-- Video 10: ID yxXnLtLFYPk -->
+        <a href="https://www.youtube.com/watch?v=yxXnLtLFYPk" target="_blank" class="video-card">
+            <div style="position: relative;">
+                <img src="https://img.youtube.com/vi/yxXnLtLFYPk/maxresdefault.jpg" alt="Video Thumbnail">
+                <div class="play-icon"></div>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title"></h3>
+            </div>
+        </a>
+
+        <!-- Video 11: ID i2o_crAi1jI -->
+        <a href="https://www.youtube.com/watch?v=i2o_crAi1jI" target="_blank" class="video-card">
+            <div style="position: relative;">
+                <img src="https://img.youtube.com/vi/i2o_crAi1jI/maxresdefault.jpg" alt="Video Thumbnail">
+                <div class="play-icon"></div>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title"></h3>
+            </div>
+        </a>
+    </main>
+
+</body>
+
+</html>
